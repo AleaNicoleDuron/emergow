@@ -1,0 +1,258 @@
+/* ===================================================
+   ❤️ ABOUT SECTION — VISIBLE MODERN RED CARD DESIGN
+=================================================== */
+#about {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 6rem 2rem;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+  text-align: center;
+  color: #4d4d4d;
+}
+
+/* ===============================
+   HEADER TITLE + DESCRIPTION
+=============================== */
+.about-header {
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.about-header h2 {
+  font-family: "Inter", sans-serif;
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #b91c1c;
+  line-height: 1.3;
+}
+
+.highlight,
+.emer {
+  color: #000;
+}
+
+.go {
+  color: #b91c1c;
+}
+
+/* Make paragraph below Emergo text bold */
+.about-header p.emer-text {
+  font-weight: 700;
+}
+
+.about-header p {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+  max-width: 700px;
+}
+
+/* ===============================
+   ABOUT CARDS — ENHANCED VISIBILITY
+=============================== */
+.about-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2.5rem;
+  padding: 0 2rem;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.about-card {
+  position: relative;
+  background: linear-gradient(180deg, #ffffff 0%, #fff6f6 100%);
+  border-radius: 1rem;
+  padding: 2.5rem 2rem;
+  flex: 1 1 300px;
+  max-width: 340px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(185, 28, 28, 0.15);
+  border: 2px solid #f2dede;
+  transition: all 0.35s ease;
+  overflow: hidden;
+}
+
+/* 🔥 Hover Glow & Lift Effect */
+.about-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  border-color: #b91c1c;
+  box-shadow: 0 10px 30px rgba(185, 28, 28, 0.25);
+}
+
+/* ✨ Gradient border light */
+.about-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 1rem;
+  padding: 2px;
+  background: linear-gradient(135deg, #ff4d4d, #b91c1c);
+  -webkit-mask: 
+    linear-gradient(#fff 0 0) content-box, 
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.about-card:hover::before {
+  opacity: 1;
+}
+
+/* Optional icon or image */
+.about-card img,
+.about-card svg {
+  width: 60px;
+  height: 60px;
+  color: #b91c1c;
+  margin-bottom: 0.75rem;
+}
+
+/* Card Title */
+.about-card h3 {
+  font-family: "Inter", sans-serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #b91c1c;
+  margin-bottom: 0.25rem;
+}
+
+/* Card Description */
+.about-card p {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+  max-width: 260px;
+}
+
+/* ===============================
+   CLIENTS SECTION
+=============================== */
+.clients-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0px 144px;
+  gap: 16px;
+  width: 100%;
+  max-width: 1440px;
+}
+
+.clients-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  max-width: 1110px;
+}
+
+.clients-header h3 {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 44px;
+  color: #4d4d4d;
+  text-align: center;
+}
+
+.clients-header p {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #717171;
+  text-align: center;
+}
+
+.clients-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  padding-top: 1rem;
+}
+
+.client-logo {
+  width: 64px;
+  height: 64px;
+  border-radius: 8px;
+  background: #f9f9f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.client-logo:hover {
+  transform: scale(1.1);
+  background: #fff0f0;
+}
+
+.client-logo svg,
+.client-logo img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  filter: grayscale(100%);
+  transition: filter 0.3s ease;
+}
+
+.client-logo:hover svg,
+.client-logo:hover img {
+  filter: none;
+}
+
+/* ===============================
+   RESPONSIVE DESIGN
+=============================== */
+@media (max-width: 992px) {
+  .about-cards {
+    justify-content: center;
+  }
+  .clients-section {
+    padding: 0 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  #about {
+    padding: 4rem 1.5rem;
+  }
+
+  .about-header h2 {
+    font-size: 2rem;
+  }
+
+  .about-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .clients-header h3 {
+    font-size: 1.75rem;
+  }
+
+  .client-logo {
+    width: 56px;
+    height: 56px;
+  }
+}

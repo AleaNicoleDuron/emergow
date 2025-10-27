@@ -1,0 +1,99 @@
+/* ===============================
+   TERMS & POLICY SECTION - MODERN STYLE
+=============================== */
+
+.terms-section {
+  padding: 6rem 2rem;
+  background-color: #ffffff; /* clean white background */
+  color: #333;
+  scroll-margin-top: 100px; /* for smooth anchor scrolling under sticky header */
+  display: flex;
+  justify-content: center;
+}
+
+.terms-container {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: #fdfdfd; /* subtle card background */
+  border-radius: 1rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08); /* soft shadow */
+  padding: 3rem 2rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.terms-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.terms-title {
+  font-size: 2.8rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #1a1a1a;
+  letter-spacing: 1px;
+}
+
+/* ===============================
+   SPECIFIC COLOR FOR TERMS & POLICY
+=============================== */
+.terms-title .terms-word {
+  color: #000000; /* black for "Terms" */
+}
+
+.terms-title .policy-word {
+  color: #ff4b4b; /* red for "Policy" */
+}
+
+.terms-content h3 {
+  font-size: 1.6rem;
+  margin-top: 1.8rem;
+  margin-bottom: 0.6rem;
+  color: #222;
+  font-weight: 700;
+  position: relative;
+  padding-left: 1rem;
+}
+
+.terms-content h3::before {
+  position: absolute;
+  left: 0;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.terms-content p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+  color: #555;
+  text-align: justify;
+}
+
+/* Optional hover highlight effect */
+.terms-content p:hover {
+  color: #111;
+  background-color: #fef7f7;
+  border-radius: 0.5rem;
+  padding: 0.2rem 0.5rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .terms-container {
+    padding: 2rem 1.5rem;
+  }
+
+  .terms-title {
+    font-size: 2.2rem;
+  }
+
+  .terms-content h3 {
+    font-size: 1.4rem;
+  }
+
+  .terms-content p {
+    font-size: 1rem;
+  }
+}
